@@ -1,0 +1,14 @@
+{
+  "name": "ncore-torbox-vercel",
+  "version": "1.0.0",
+  "description": "Stremio addon: nCore keresés + TorBox letöltés/seedelés, Vercelen futtatva",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env server.js",
+    "test": "node test/test.js && node test/cleanup_test.js"
+  }
+}
