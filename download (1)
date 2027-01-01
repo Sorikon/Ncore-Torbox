@@ -1,0 +1,5 @@
+# Csak fejlesztéshez és helyi ellenőrzéshez kell, ne kerüljön ki statikus fájlként.
+test/
+tools/
+*.md
+.env*
